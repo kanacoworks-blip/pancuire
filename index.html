@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pan cuire（パンキュイール）| 茨木市のパン屋 3店舗</title>
+  <meta name="description" content="茨木市のブーランジェリー「pan cuire（パンキュイール）」。玉櫛本店・阪急茨木店・おにクルTerrace店の3店舗。国産小麦使用の食パンやカレーパン、プレミアムクリームパンが人気。">
+  <meta property="og:title" content="pan cuire（パンキュイール）| 茨木市のパン屋">
+  <meta property="og:description" content="茨木市玉櫛・阪急茨木・おにクルの3店舗を展開するブーランジェリー。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo" aria-label="pan cuire トップへ">
+        pan cuire
+        <span>Boulangerie in Ibaraki, Osaka</span>
+      </a>
+
+      <nav class="header-nav" aria-label="メインナビゲーション">
+        <a href="#shops">店舗紹介</a>
+        <a href="#tamakushi">玉櫛本店</a>
+        <a href="#hankyu">阪急茨木店</a>
+        <a href="#terrace">Terrace店</a>
+        <a href="#access">アクセス</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="モバイルナビゲーション">
+    <a href="#shops">店舗紹介</a>
+    <a href="#tamakushi">玉櫛本店</a>
+    <a href="#hankyu">阪急茨木店</a>
+    <a href="#terrace">Terrace店</a>
+    <a href="#access">アクセス</a>
+  </nav>
+
+  <main>
+
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section id="hero" aria-label="メインビジュアル">
+      <div class="hero-bg" role="img" aria-label="パンキュイールのパン"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Boulangerie in Ibaraki, Osaka</p>
+        <h1 class="hero-title">
+          もう食べた？<br>パンキュイールの人気パン
+        </h1>
+        <p class="hero-sub">
+          あのパンも？実はおにクルのパンは<br>パンキュイールのパンなんです
+        </p>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">SCROLL</div>
+    </section>
+
+    <!-- ============================================
+         OWNER INTRODUCTION
+         ============================================ -->
+    <section id="owner" aria-labelledby="owner-heading">
+      <div class="container">
+        <div class="owner-intro fade-in">
+          <h2 id="owner-heading">
+            はじめまして。pan cuire 店主の<em>小串</em>です。<br>
+            ちょっとだけ、パンのこと お店のこと話させてください
+          </h2>
+        </div>
+
+        <div class="owner-card fade-in fade-in-delay-1">
+          <div class="owner-photo" aria-hidden="true">
+            <div class="owner-photo-placeholder">🍞</div>
+          </div>
+          <div class="owner-info">
+            <h3>小串 一行</h3>
+            <p class="owner-en">Kazuyuki Ogushi&ensp;/&ensp;店主</p>
+            <p class="owner-profile">
+              1976年生まれ。製菓製パン専門学校卒業後、27歳でパンの世界へ。31歳で渡仏。帰国後、2011年にブーランジェリー パン・パリッシュを寝屋川市に開業。2018年、茨木市に移転し pan cuire として再出発。現在3店舗を展開。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         3 SHOPS OVERVIEW
+         ============================================ -->
+    <section id="shops" class="bg-cream" aria-labelledby="shops-heading">
+      <div class="container section-padding">
+        <div class="section-header fade-in">
+          <p class="section-label">Our Shops</p>
+          <h2 class="section-title" id="shops-heading">3つのお店</h2>
+          <p class="section-desc">茨木市内に3店舗。すべてのパンは玉櫛本店の工房で焼き上げ、各店舗にお届けしています。</p>
+        </div>
+
+        <div class="shop-cards">
+          <!-- Card 01 -->
+          <article class="shop-card fade-in fade-in-delay-1" onclick="document.querySelector('#tamakushi').scrollIntoView({behavior:'smooth', block:'start'})">
+            <div class="shop-card-img">
+              <img src="images/pamphlet_cover.jpg" alt="玉櫛本店 外観" loading="lazy">
+              <span class="shop-number">01</span>
+            </div>
+            <div class="shop-card-body">
+              <h3>玉櫛本店</h3>
+              <p class="shop-card-catch">一番早く全てのパンが生まれる場所</p>
+              <div class="shop-card-meta">
+                <span><span class="icon">🕘</span>9:00〜17:00</span>
+                <span><span class="icon">📅</span>定休：日・月曜日</span>
+              </div>
+              <p class="shop-card-best"><strong>人気No.1：</strong>cuire食パン</p>
+              <span class="shop-card-link">詳しく見る →</span>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="shop-card fade-in fade-in-delay-2" onclick="document.querySelector('#hankyu').scrollIntoView({behavior:'smooth', block:'start'})">
+            <div class="shop-card-img">
+              <img src="images/pamphlet_inner.jpg" alt="阪急茨木店 外観" loading="lazy">
+              <span class="shop-number">02</span>
+            </div>
+            <div class="shop-card-body">
+              <h3>阪急茨木店</h3>
+              <p class="shop-card-catch">帰り道に寄り道が今は帰り道</p>
+              <div class="shop-card-meta">
+                <span><span class="icon">🕘</span>9:30〜19:00</span>
+                <span><span class="icon">📅</span>定休：日・月曜日</span>
+              </div>
+              <p class="shop-card-best"><strong>人気No.1：</strong>プレミアムクリームパン</p>
+              <span class="shop-card-link">詳しく見る →</span>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="shop-card fade-in fade-in-delay-3" onclick="document.querySelector('#terrace').scrollIntoView({behavior:'smooth', block:'start'})">
+            <div class="shop-card-img">
+              <img src="images/pamphlet_back.jpg" alt="おにクルTerrace店 外観" loading="lazy">
+              <span class="shop-number">03</span>
+            </div>
+            <div class="shop-card-body">
+              <h3>おにクルTerrace店</h3>
+              <p class="shop-card-catch">鬼も来たくなるブレッド＆カフェ</p>
+              <div class="shop-card-meta">
+                <span><span class="icon">🕙</span>10:00〜20:00</span>
+                <span><span class="icon">📅</span>定休：第2・第4月曜日</span>
+              </div>
+              <p class="shop-card-best"><strong>人気No.1：</strong>野菜とベーコンのグリルフォカッチャ</p>
+              <span class="shop-card-link">詳しく見る →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         TAMAKUSHI DETAIL
+         ============================================ -->
+    <section id="tamakushi" class="shop-detail" aria-labelledby="tamakushi-heading">
+      <div class="container">
+        <div class="shop-detail-inner">
+
+          <!-- Photo -->
+          <div class="shop-detail-photo fade-in">
+            <img src="images/pamphlet_cover.jpg" alt="玉櫛本店 店内のようす" loading="lazy">
+          </div>
+
+          <!-- Text -->
+          <div class="fade-in fade-in-delay-1">
+            <p class="shop-number-large">01 / Tamakushi Honten</p>
+            <h2 class="shop-detail-title" id="tamakushi-heading">玉櫛本店</h2>
+            <p class="shop-detail-catch">一番早く全てのパンが生まれる場所</p>
+
+            <p class="shop-detail-text">
+              まずはうちの原点、玉櫛本店から。茨木市駅につながる高瀬川通り沿いの便利な住宅街にあります。自転車でふらっと、お散歩のついでに。家族連れの方からお年寄りまで、ほんとに幅広い世代の方に来ていただいてます。
+            </p>
+            <p class="shop-detail-text">
+              本店の一番の特徴は、木の温もりがある対面式のショーケース。「これどんな味ですか？」って気軽に聞いてもらえるし、スタッフが素材や食べ方を丁寧にお伝えします。
+            </p>
+
+            <div class="delivery-badges">
+              <span class="delivery-badge">🌅 オープン 9:00</span>
+              <span class="delivery-badge">🍞 焼きたて 12:00頃〜</span>
+            </div>
+
+            <!-- Best 3 -->
+            <div class="best3-title">人気パン BEST 3</div>
+            <div class="best3-list">
+              <div class="best3-item">
+                <div class="best3-rank">1</div>
+                <div class="best3-info">
+                  <div class="best3-name">cuire食パン</div>
+                  <div class="best3-price">¥340（税別）</div>
+                  <div class="best3-desc">国産小麦の独自ブレンド×長時間熟成。もちもちしながらもほどけるような口どけと柔らかさを追求した、しっとりもちもち食パン。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">2</div>
+                <div class="best3-info">
+                  <div class="best3-name">カレーパン</div>
+                  <div class="best3-price">¥280（税別）</div>
+                  <div class="best3-desc">カレールーのブレンドでまろやかさと旨みを引き出す。一度揚げてから焼いているので、油っこくない。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">3</div>
+                <div class="best3-info">
+                  <div class="best3-name">プレミアムクリームパン</div>
+                  <div class="best3-price">¥230（税別）</div>
+                  <div class="best3-desc">バニラ香る「飲めるクリームパン」。タヒチ産バニラビーンズで炊き上げた自家製カスタードをたっぷり。</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Info Table -->
+            <table class="shop-info-table" aria-label="玉櫛本店 店舗情報">
+              <tr><th>住所</th><td>茨木市玉櫛2丁目30-22-106</td></tr>
+              <tr><th>最寄り駅</th><td>阪急京都線 南茨木駅 徒歩15分</td></tr>
+              <tr><th>電話</th><td><a href="tel:0726577774">072-657-7774</a></td></tr>
+              <tr><th>営業時間</th><td>9:00〜17:00</td></tr>
+              <tr><th>定休日</th><td>日・月曜日</td></tr>
+              <tr><th>駐車場</th><td>なし</td></tr>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         HANKYU DETAIL
+         ============================================ -->
+    <section id="hankyu" class="shop-detail bg-cream" aria-labelledby="hankyu-heading">
+      <div class="container">
+        <div class="shop-detail-inner reverse">
+
+          <!-- Photo -->
+          <div class="shop-detail-photo fade-in">
+            <img src="images/pamphlet_inner.jpg" alt="阪急茨木店 店内のようす" loading="lazy">
+          </div>
+
+          <!-- Text -->
+          <div class="fade-in fade-in-delay-1">
+            <p class="shop-number-large">02 / Hankyu Ibaraki</p>
+            <h2 class="shop-detail-title" id="hankyu-heading">阪急茨木店</h2>
+            <p class="shop-detail-catch">帰り道に寄り道が今は帰り道</p>
+
+            <p class="shop-detail-text">
+              実は僕、寝屋川でお店をやってた時からずっと「北摂で店を出したい」って思いがあったんです。たまたまの縁でこの場所に決まったんですけど、今ではたくさんの常連さんとの出会いにつながってます。
+            </p>
+            <p class="shop-detail-text">
+              茨木店を始めて驚いたのが、北摂のお客さまのパン愛の深さ。カンパーニュやフォカッチャなど季節の食材を使ったアレンジや、あまりよそにはないようなメニューを意識しています。
+            </p>
+
+            <div class="delivery-badges">
+              <span class="delivery-badge">🚚 1便目 9:30</span>
+              <span class="delivery-badge">🚚 2便目 13:00</span>
+              <span class="delivery-badge">🚚 3便目 17:00</span>
+            </div>
+
+            <!-- Best 3 -->
+            <div class="best3-title">人気パン BEST 3</div>
+            <div class="best3-list">
+              <div class="best3-item">
+                <div class="best3-rank">1</div>
+                <div class="best3-info">
+                  <div class="best3-name">プレミアムクリームパン</div>
+                  <div class="best3-price">¥230（税別）</div>
+                  <div class="best3-desc">ダントツの1位。タヒチ産バニラビーンズで炊き上げた自家製カスタードがとろける瞬間、みなさんいい笑顔になるんです。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">2</div>
+                <div class="best3-info">
+                  <div class="best3-name">cuire食パン</div>
+                  <div class="best3-price">¥340（税別）</div>
+                  <div class="best3-desc">しっとりもちもち食パン。「美味しいのがまた来た」でリピーターが絶えない、僕らの誇りです。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">3</div>
+                <div class="best3-info">
+                  <div class="best3-name">タルタルフィッシュかぼちゃサンド</div>
+                  <div class="best3-price">¥490（税別）</div>
+                  <div class="best3-desc">ボリューム満点の最強サンド。「美味しさと驚きが合わさった化学反応だ」とオーナーも太鼓判。</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Info Table -->
+            <table class="shop-info-table" aria-label="阪急茨木店 店舗情報">
+              <tr><th>住所</th><td>茨木市舟木町1-26</td></tr>
+              <tr><th>最寄り駅</th><td>阪急京都線 茨木市駅 徒歩2分</td></tr>
+              <tr><th>電話</th><td><a href="tel:0726465856">072-646-5856</a></td></tr>
+              <tr><th>営業時間</th><td>9:30〜19:00</td></tr>
+              <tr><th>定休日</th><td>日・月曜日</td></tr>
+              <tr><th>駐車場</th><td>なし</td></tr>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         TERRACE DETAIL
+         ============================================ -->
+    <section id="terrace" class="shop-detail" aria-labelledby="terrace-heading">
+      <div class="container">
+        <div class="shop-detail-inner">
+
+          <!-- Photo -->
+          <div class="shop-detail-photo fade-in">
+            <img src="images/pamphlet_back.jpg" alt="おにクルTerrace店 外観" loading="lazy">
+          </div>
+
+          <!-- Text -->
+          <div class="fade-in fade-in-delay-1">
+            <p class="shop-number-large">03 / Onikuru Terrace</p>
+            <h2 class="shop-detail-title" id="terrace-heading">おにクルTerrace店</h2>
+            <p class="shop-detail-catch">鬼も来たくなるブレッド＆カフェ</p>
+
+            <p class="shop-detail-text">
+              3店舗目は、茨木市の新しいランドマーク「おにクル」のテラス店。図書館、プラネタリウム、子育て支援施設…家族連れからお年寄りまで、いろんな人が集まる場所です。
+            </p>
+            <p class="shop-detail-text">
+              長年のパートナーであるティコラッテさんからお声がけいただいて、信頼する仲間とのタッグだったので迷わなかったですね。どの世代の方でも笑顔になれるメニューを揃えてます。
+            </p>
+
+            <div class="delivery-badges">
+              <span class="delivery-badge">🚚 1便目 9:30</span>
+              <span class="delivery-badge">🚚 2便目 13:30（売り切れゴメン）</span>
+            </div>
+
+            <!-- Sandwich Feature -->
+            <div class="sandwich-box fade-in">
+              <div class="sandwich-box-title">🥪 このサンド、作りたてです。</div>
+              <p class="sandwich-box-text">
+                テラス店では注文を受けてから作る、できたてサンドイッチメニューがあります！できたてサンドイッチはここでしか食べられません。「おだし香るたまごサンドイッチ」もそのひとつ。
+              </p>
+              <div class="supervisor-tag">
+                <span class="sv-badge">監修</span>
+                <span>サンドイッチ研究の第一人者・ナガタユイさん（フードコーディネーター、『サンドイッチの発想と組み立て』著者）</span>
+              </div>
+            </div>
+
+            <!-- Best 3 -->
+            <div class="best3-title">人気パン BEST 3</div>
+            <div class="best3-list">
+              <div class="best3-item">
+                <div class="best3-rank">1</div>
+                <div class="best3-info">
+                  <div class="best3-name">野菜とベーコンのグリルフォカッチャ</div>
+                  <div class="best3-price">¥330（税込）</div>
+                  <div class="best3-desc">気軽に美味しくお野菜を取りたいという思いから生まれたピザ風フォカッチャ。ヘルシーで食べ応えのある一品。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">2</div>
+                <div class="best3-info">
+                  <div class="best3-name">かりかりバニラメロンパン</div>
+                  <div class="best3-price">¥209（税込）</div>
+                  <div class="best3-desc">菓子パンの定番を、とことんこだわり抜いて。口の中で溶けるようなクッキー生地の食感が自慢。</div>
+                </div>
+              </div>
+              <div class="best3-item">
+                <div class="best3-rank">3</div>
+                <div class="best3-info">
+                  <div class="best3-name">おだし香るたまごサンドイッチ</div>
+                  <div class="best3-price">ドリンクセット ¥950（税込）</div>
+                  <div class="best3-desc">いつものたまごサンドが、カツオの効いたお出汁と合わさって贅沢な逸品に。</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Info Table -->
+            <table class="shop-info-table" aria-label="おにクルTerrace店 店舗情報">
+              <tr><th>住所</th><td>茨木市駅前3丁目9-45 おにクル1階</td></tr>
+              <tr><th>最寄り駅</th><td>阪急京都線 茨木市駅 徒歩8分</td></tr>
+              <tr><th>電話</th><td><a href="tel:0726656690">072-665-6690</a></td></tr>
+              <tr><th>営業時間</th><td>10:00〜20:00</td></tr>
+              <tr><th>定休日</th><td>第2・第4月曜日</td></tr>
+              <tr><th>駐車場</th><td>市役所共用駐車場あり</td></tr>
+              <tr><th>備考</th><td>第1・第3月曜はサンドイッチのみ</td></tr>
+              <tr><th>Instagram</th><td><a href="https://www.instagram.com/teacolatte_terrace/" target="_blank" rel="noopener">@teacolatte_terrace</a></td></tr>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PAMPHLET (パンフレット紹介)
+         ============================================ -->
+    <section id="pamphlet" aria-labelledby="pamphlet-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Pan Cuire News</p>
+          <h2 class="section-title" id="pamphlet-heading">パンキュイール通信 vol.0</h2>
+          <p class="section-desc">3店舗の魅力をぎゅっと詰め込んだ、創刊号フリーペーパーです。各店舗にてお手にとりください。</p>
+        </div>
+        <div class="pamphlet-images fade-in">
+          <img src="images/pamphlet_cover.jpg" alt="パンキュイール通信 vol.0 表紙" loading="lazy">
+          <img src="images/pamphlet_inner.jpg" alt="パンキュイール通信 vol.0 中面" loading="lazy">
+          <img src="images/pamphlet_back.jpg" alt="パンキュイール通信 vol.0 裏表紙" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ACCESS
+         ============================================ -->
+    <section id="access" class="bg-cream" aria-labelledby="access-heading">
+      <div class="container section-padding">
+        <div class="section-header fade-in">
+          <p class="section-label">Access</p>
+          <h2 class="section-title" id="access-heading">アクセス</h2>
+          <p class="section-desc">茨木市内3店舗。どのお店も電車＋徒歩でお越しいただけます。</p>
+        </div>
+
+        <div class="access-cards">
+          <!-- 玉櫛本店 -->
+          <div class="access-card fade-in">
+            <p class="access-num">01 / Tamakushi</p>
+            <h3 class="access-name">玉櫛本店</h3>
+            <div class="access-info">
+              <span>
+                <span class="ai-icon">📍</span>
+                <span class="ai-label">住所</span>
+                <span class="ai-value">茨木市玉櫛2丁目30-22-106</span>
+              </span>
+              <span>
+                <span class="ai-icon">🚆</span>
+                <span class="ai-label">最寄り</span>
+                <span class="ai-value">南茨木駅 徒歩15分</span>
+              </span>
+              <span>
+                <span class="ai-icon">☎</span>
+                <span class="ai-label">電話</span>
+                <a class="ai-value" href="tel:0726577774">072-657-7774</a>
+              </span>
+              <span>
+                <span class="ai-icon">🕘</span>
+                <span class="ai-label">営業</span>
+                <span class="ai-value">9:00〜17:00</span>
+              </span>
+              <span>
+                <span class="ai-icon">📅</span>
+                <span class="ai-label">定休</span>
+                <span class="ai-value">日・月曜日</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 阪急茨木店 -->
+          <div class="access-card fade-in fade-in-delay-1">
+            <p class="access-num">02 / Hankyu Ibaraki</p>
+            <h3 class="access-name">阪急茨木店</h3>
+            <div class="access-info">
+              <span>
+                <span class="ai-icon">📍</span>
+                <span class="ai-label">住所</span>
+                <span class="ai-value">茨木市舟木町1-26</span>
+              </span>
+              <span>
+                <span class="ai-icon">🚆</span>
+                <span class="ai-label">最寄り</span>
+                <span class="ai-value">茨木市駅 徒歩2分</span>
+              </span>
+              <span>
+                <span class="ai-icon">☎</span>
+                <span class="ai-label">電話</span>
+                <a class="ai-value" href="tel:0726465856">072-646-5856</a>
+              </span>
+              <span>
+                <span class="ai-icon">🕘</span>
+                <span class="ai-label">営業</span>
+                <span class="ai-value">9:30〜19:00</span>
+              </span>
+              <span>
+                <span class="ai-icon">📅</span>
+                <span class="ai-label">定休</span>
+                <span class="ai-value">日・月曜日</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Terrace店 -->
+          <div class="access-card fade-in fade-in-delay-2">
+            <p class="access-num">03 / Onikuru Terrace</p>
+            <h3 class="access-name">おにクルTerrace店</h3>
+            <div class="access-info">
+              <span>
+                <span class="ai-icon">📍</span>
+                <span class="ai-label">住所</span>
+                <span class="ai-value">茨木市駅前3丁目9-45 おにクル1階</span>
+              </span>
+              <span>
+                <span class="ai-icon">🚆</span>
+                <span class="ai-label">最寄り</span>
+                <span class="ai-value">茨木市駅 徒歩8分</span>
+              </span>
+              <span>
+                <span class="ai-icon">☎</span>
+                <span class="ai-label">電話</span>
+                <a class="ai-value" href="tel:0726656690">072-665-6690</a>
+              </span>
+              <span>
+                <span class="ai-icon">🕙</span>
+                <span class="ai-label">営業</span>
+                <span class="ai-value">10:00〜20:00</span>
+              </span>
+              <span>
+                <span class="ai-icon">📅</span>
+                <span class="ai-label">定休</span>
+                <span class="ai-value">第2・第4月曜日</span>
+              </span>
+              <span>
+                <span class="ai-icon">🅿</span>
+                <span class="ai-label">駐車場</span>
+                <span class="ai-value">市役所共用駐車場</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 店舗間移動時間 -->
+        <div class="access-times fade-in">
+          <h3>🚴 店舗間の移動時間</h3>
+          <div class="access-times-grid">
+            <div class="access-time-item">
+              <strong>玉櫛本店 ⇔ 阪急茨木店</strong>
+              車：約5分 / 自転車：約10分
+            </div>
+            <div class="access-time-item">
+              <strong>玉櫛本店 ⇔ Terrace店</strong>
+              車：約6分 / 自転車：約10分
+            </div>
+            <div class="access-time-item">
+              <strong>阪急茨木店 ⇔ Terrace店</strong>
+              徒歩：約6分（約500m）
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo">pan cuire</div>
+          <p class="footer-tagline">Boulangerie in Ibaraki, Osaka</p>
+          <p class="footer-sns" style="margin-top:12px;">
+            Instagram：<a href="https://www.instagram.com/pan_cuire/" target="_blank" rel="noopener">@pan_cuire</a>
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#tamakushi">玉櫛本店</a>
+          <a href="#hankyu">阪急茨木店</a>
+          <a href="#terrace">Terrace店</a>
+          <a href="#access">アクセス</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 pan cuire. 本サイト掲載の価格は2026年3月時点のものです。</span>
+        <span>Boulangerie in Ibaraki, Osaka</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
